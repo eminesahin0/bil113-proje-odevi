@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f2f2f2;
+}
+
+/* ÜST BAŞLIK */
+header {
+    background-color: #5dc8d8;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* MENÜ */
+nav {
+    background-color: #ffffff;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(141, 255, 131);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* İÇERİK */
+.container {
+    padding: 40px;
+}
+
+/* BAŞLIKLAR */
+.container h2 {
+    margin-bottom: 20px;
+    color: #9ebcd9;
+}
+
+/* İLETİŞİM */
+.contact {
+    margin-top: 20px;
+}
+
+.contact p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
